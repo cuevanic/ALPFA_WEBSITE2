@@ -1,0 +1,2103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Membership - Fitting Rich Cockroach</title>
+    <meta property="og:title" content="Membership - Fitting Rich Cockroach" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Roboto;
+        font-size: 1rem;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: undefined;
+        text-transform: undefined;
+        letter-spacing: normal;
+        line-height: 1.55;
+        color: var(--color-on-surface);
+        background: var(--color-surface);
+
+        fill: var(--color-on-surface);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./membership.css" rel="stylesheet" />
+
+      <div class="membership-container1">
+        <navigation-wrapper class="navigation-wrapper">
+          <!--Navigation component-->
+          <div class="navigation-container1">
+            <div class="navigation-container2">
+              <div class="navigation-container3">
+                <style>
+                  @media (prefers-reduced-motion: reduce) {
+                  .navigation-brand-link, .navigation-link, .navigation-mobile-toggle, .navigation-toggle-icon, .navigation-mobile-overlay, .navigation-mobile-item, .navigation-mobile-link, .navigation-cta {
+                    transition: none;
+                  }
+                  .navigation-link::before {
+                    transition: none;
+                  }
+                  }
+                </style>
+              </div>
+            </div>
+            <div class="navigation-container4">
+              <div class="navigation-container5">
+                <script defer="" data-name="navigation">
+                  (function(){
+                    const navigationToggle = document.getElementById('navigationToggle')
+                    const navigationOverlay = document.getElementById('navigationOverlay')
+                    const navigationLinks = document.getElementById('navigationLinks')
+
+                    function toggleMobileMenu() {
+                      const isExpanded = navigationToggle.getAttribute('aria-expanded') === 'true'
+                      const newState = !isExpanded
+
+                      navigationToggle.setAttribute('aria-expanded', newState.toString())
+
+                      if (newState) {
+                        navigationOverlay.classList.add('navigation-mobile-active')
+                        document.body.style.overflow = 'hidden'
+                      } else {
+                        navigationOverlay.classList.remove('navigation-mobile-active')
+                        document.body.style.overflow = ''
+                      }
+                    }
+
+                    function closeMobileMenu() {
+                      navigationToggle.setAttribute('aria-expanded', 'false')
+                      navigationOverlay.classList.remove('navigation-mobile-active')
+                      document.body.style.overflow = ''
+                    }
+
+                    // Toggle menu on button click
+                    navigationToggle.addEventListener('click', toggleMobileMenu)
+
+                    // Close menu when clicking on mobile links
+                    const mobileLinks = navigationOverlay.querySelectorAll(
+                      '.navigation-mobile-link'
+                    )
+                    mobileLinks.forEach((link) => {
+                      link.addEventListener('click', closeMobileMenu)
+                    })
+
+                    // Close menu on escape key
+                    document.addEventListener('keydown', (e) => {
+                      if (
+                        e.key === 'Escape' &&
+                        navigationOverlay.classList.contains('navigation-mobile-active')
+                      ) {
+                        closeMobileMenu()
+                      }
+                    })
+
+                    // Close menu when clicking outside on larger screens
+                    document.addEventListener('click', (e) => {
+                      const isClickInsideNav =
+                        navigationToggle.contains(e.target) ||
+                        navigationOverlay.contains(e.target)
+
+                      if (
+                        !isClickInsideNav &&
+                        navigationOverlay.classList.contains('navigation-mobile-active')
+                      ) {
+                        closeMobileMenu()
+                      }
+                    })
+
+                    // Handle window resize to close mobile menu when switching to desktop
+                    window.addEventListener('resize', () => {
+                      if (
+                        window.innerWidth > 991 &&
+                        navigationOverlay.classList.contains('navigation-mobile-active')
+                      ) {
+                        closeMobileMenu()
+                      }
+                    })
+                  })()
+                </script>
+              </div>
+            </div>
+            <nav
+              role="navigation"
+              aria-label="Main navigation"
+              class="navigation-wrapper"
+            >
+              <div class="navigation-container">
+                <div class="navigation-brand">
+                  <a href="index.html">
+                    <div
+                      aria-label="KeanConnect homepage"
+                      class="navigation-brand-link"
+                    >
+                      <div class="navigation-logo">
+                        <div class="navigation-logo-icon"><span>KC</span></div>
+                        <div class="navigation-logo-text">
+                          <span class="navigation-logo-title">KeanConnect</span>
+                          <span class="navigation-logo-subtitle">
+                            ALPFA Kean
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div id="navigationLinks" class="navigation-links">
+                  <ul role="menubar" class="navigation-menu">
+                    <li role="none" class="navigation-item">
+                      <a href="membership.html">
+                        <div role="menuitem" class="navigation-link">
+                          <span>Membership</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li role="none" class="navigation-item">
+                      <a href="mentorship.html">
+                        <div role="menuitem" class="navigation-link">
+                          <span>Mentorship &amp; Career Resources</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li role="none" class="navigation-item navigation-item-cta">
+                      <a href="membership.html">
+                        <div class="navigation-cta btn btn-primary">
+                          <span>Join Today</span>
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <button
+                  id="navigationToggle"
+                  aria-label="Toggle navigation menu"
+                  aria-expanded="false"
+                  aria-controls="navigationLinks"
+                  class="navigation-mobile-toggle"
+                >
+                  <span
+                    class="navigation-navigation-toggle-icon1 navigation-toggle-menu"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M4 5h16M4 12h16M4 19h16"
+                      ></path>
+                    </svg>
+                  </span>
+                  <span class="navigation-navigation-toggle-icon2">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M18 6L6 18M6 6l12 12"
+                      ></path>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+              <div id="navigationOverlay" class="navigation-mobile-overlay">
+                <div class="navigation-mobile-menu">
+                  <ul role="menubar" class="navigation-mobile-list">
+                    <li role="none" class="navigation-mobile-item">
+                      <a href="membership.html">
+                        <div role="menuitem" class="navigation-mobile-link">
+                          <span>Membership</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li role="none" class="navigation-mobile-item">
+                      <a href="mentorship.html">
+                        <div role="menuitem" class="navigation-mobile-link">
+                          <span>Mentorship &amp; Career Resources</span>
+                        </div>
+                      </a>
+                    </li>
+                    <li
+                      role="none"
+                      class="navigation-mobile-item navigation-mobile-item-cta"
+                    >
+                      <a href="membership.html">
+                        <div class="navigation-mobile-cta btn btn-primary">
+                          <span>Join Today</span>
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </navigation-wrapper>
+        <div class="membership-container2">
+          <div class="membership-container3">
+            <script defer="" data-name="membership-interactions">
+              (function(){
+                // Testimonials Carousel
+                const testimonialsTrack = document.getElementById('testimonialsTrack')
+                const prevBtn = document.getElementById('prevBtn')
+                const nextBtn = document.getElementById('nextBtn')
+
+                let currentSlide = 0
+                const totalSlides = document.querySelectorAll('.testimonial-card').length
+                const slidesToShow = window.innerWidth > 767 ? 3 : 1
+                const maxSlide = totalSlides - slidesToShow
+
+                function updateCarousel() {
+                  const slideWidth = window.innerWidth > 767 ? 33.333 : 100
+                  const translateX = -currentSlide * slideWidth
+                  testimonialsTrack.style.transform = `translateX(${translateX}%)`
+
+                  // Update button states
+                  prevBtn.disabled = currentSlide <= 0
+                  nextBtn.disabled = currentSlide >= maxSlide
+
+                  prevBtn.style.opacity = currentSlide <= 0 ? '0.5' : '1'
+                  nextBtn.style.opacity = currentSlide >= maxSlide ? '0.5' : '1'
+                }
+
+                prevBtn.addEventListener('click', () => {
+                  if (currentSlide > 0) {
+                    currentSlide--
+                    updateCarousel()
+                  }
+                })
+
+                nextBtn.addEventListener('click', () => {
+                  if (currentSlide < maxSlide) {
+                    currentSlide++
+                    updateCarousel()
+                  }
+                })
+
+                // Auto-advance carousel
+                let autoSlideInterval = setInterval(() => {
+                  if (currentSlide >= maxSlide) {
+                    currentSlide = 0
+                  } else {
+                    currentSlide++
+                  }
+                  updateCarousel()
+                }, 5000)
+
+                // Pause auto-advance on hover
+                const carousel = document.querySelector('.testimonials-carousel')
+                carousel.addEventListener('mouseenter', () => {
+                  clearInterval(autoSlideInterval)
+                })
+
+                carousel.addEventListener('mouseleave', () => {
+                  autoSlideInterval = setInterval(() => {
+                    if (currentSlide >= maxSlide) {
+                      currentSlide = 0
+                    } else {
+                      currentSlide++
+                    }
+                    updateCarousel()
+                  }, 5000)
+                })
+
+                // Initialize carousel
+                updateCarousel()
+
+                // Responsive carousel updates
+                window.addEventListener('resize', () => {
+                  const newSlidesToShow = window.innerWidth > 767 ? 3 : 1
+                  const newMaxSlide = totalSlides - newSlidesToShow
+
+                  if (currentSlide > newMaxSlide) {
+                    currentSlide = newMaxSlide
+                  }
+
+                  updateCarousel()
+                })
+
+                // Benefits cards staggered animation
+                const observerOptions = {
+                  threshold: 0.1,
+                  rootMargin: '0px 0px -50px 0px',
+                }
+
+                const benefitCards = document.querySelectorAll('.benefit-card')
+                const cardObserver = new IntersectionObserver((entries) => {
+                  entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                      setTimeout(() => {
+                        entry.target.style.opacity = '1'
+                        entry.target.style.transform = 'translateY(0)'
+                      }, index * 100)
+                    }
+                  })
+                }, observerOptions)
+
+                benefitCards.forEach((card) => {
+                  card.style.opacity = '0'
+                  card.style.transform = 'translateY(30px)'
+                  card.style.transition = 'opacity 0.6s ease, transform 0.6s ease'
+                  cardObserver.observe(card)
+                })
+
+                // Pricing cards animation
+                const pricingCards = document.querySelectorAll('.pricing-card')
+                const pricingObserver = new IntersectionObserver((entries) => {
+                  entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                      setTimeout(() => {
+                        entry.target.style.opacity = '1'
+                        entry.target.style.transform = 'translateY(0) scale(1)'
+                      }, index * 150)
+                    }
+                  })
+                }, observerOptions)
+
+                pricingCards.forEach((card) => {
+                  card.style.opacity = '0'
+                  card.style.transform = 'translateY(30px) scale(0.95)'
+                  card.style.transition = 'opacity 0.8s ease, transform 0.8s ease'
+                  pricingObserver.observe(card)
+                })
+
+                // FAQ items animation
+                const faqItems = document.querySelectorAll('.faq-item')
+                const faqObserver = new IntersectionObserver((entries) => {
+                  entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                      setTimeout(() => {
+                        entry.target.style.opacity = '1'
+                        entry.target.style.transform = 'translateY(0)'
+                      }, index * 75)
+                    }
+                  })
+                }, observerOptions)
+
+                faqItems.forEach((item) => {
+                  item.style.opacity = '0'
+                  item.style.transform = 'translateY(20px)'
+                  item.style.transition = 'opacity 0.5s ease, transform 0.5s ease'
+                  faqObserver.observe(item)
+                })
+
+                // Application steps progressive reveal
+                const stepItems = document.querySelectorAll('.application-steps li')
+                const stepsObserver = new IntersectionObserver((entries) => {
+                  entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                      const steps = entry.target.parentElement.querySelectorAll('li')
+                      steps.forEach((step, index) => {
+                        setTimeout(() => {
+                          step.style.opacity = '1'
+                          step.style.transform = 'translateX(0)'
+                        }, index * 200)
+                      })
+                    }
+                  })
+                }, observerOptions)
+
+                if (stepItems.length > 0) {
+                  stepItems.forEach((step) => {
+                    step.style.opacity = '0'
+                    step.style.transform = 'translateX(-20px)'
+                    step.style.transition = 'opacity 0.6s ease, transform 0.6s ease'
+                  })
+                  stepsObserver.observe(stepItems[0])
+                }
+
+                // Hero video performance optimization
+                const heroVideo = document.querySelector('.hero-background-video')
+                if (heroVideo) {
+                  // Reduce playback rate for subtle motion
+                  heroVideo.playbackRate = 0.75
+
+                  // Pause video when not visible
+                  const videoObserver = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                      if (entry.isIntersecting) {
+                        heroVideo.play()
+                      } else {
+                        heroVideo.pause()
+                      }
+                    })
+                  })
+
+                  videoObserver.observe(heroVideo)
+                }
+
+                // Smooth reveal for hero CTA panel
+                const ctaPanel = document.querySelector('.hero-cta-panel')
+                if (ctaPanel) {
+                  setTimeout(() => {
+                    ctaPanel.style.opacity = '1'
+                    ctaPanel.style.transform = 'translateY(0)'
+                  }, 800)
+
+                  ctaPanel.style.opacity = '0'
+                  ctaPanel.style.transform = 'translateY(30px)'
+                  ctaPanel.style.transition = 'opacity 1s ease, transform 1s ease'
+                }
+              })()
+            </script>
+          </div>
+        </div>
+        <section id="hero" class="hero-section1">
+          <div class="hero-video-container">
+            <video
+              autoplay="true"
+              muted="true"
+              loop="true"
+              playsinline="true"
+              src="https://videos.pexels.com/video-files/8141615/8141615-hd_1080_1920_25fps.mp4"
+              class="hero-background-video"
+            ></video>
+            <div class="hero-overlay1"></div>
+          </div>
+          <div class="hero-content1">
+            <div class="hero-text-content">
+              <h1 class="hero-title">Advance Your Career with ALPFA Kean</h1>
+              <p class="hero-subtitle">
+                A professional community dedicated to equipping ambitious
+                students with the skills, network, and mentorship that employers
+                trust.
+              </p>
+              <p class="hero-description">
+                Join a legacy of leadership and results: tailored professional
+                development, exclusive industry connections, and measurable
+                outcomes that prepare you for success across any major.
+              </p>
+            </div>
+            <div class="hero-cta-panel">
+              <div class="cta-content">
+                <h3>Ready to Transform Your Future?</h3>
+                <p>
+                  Access events, mentors, and career resources designed to
+                  accelerate your path to leadership.
+                </p>
+                <button class="btn btn-primary btn-lg">Apply Now</button>
+                <div class="trust-indicators">
+                  <div class="indicator">
+                    <span class="indicator-number">15,000+</span>
+                    <span class="indicator-label">Active Members</span>
+                  </div>
+                  <div class="indicator">
+                    <span class="indicator-number">50+</span>
+                    <span class="indicator-label">Years Legacy</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="benefits" class="benefits-section">
+          <div class="benefits-container">
+            <div class="benefits-header">
+              <h2 class="section-title">Membership Benefits</h2>
+              <p class="section-subtitle">
+                Advance your professional trajectory with ALPFA Kean. Membership
+                delivers structured development, mentorship, and leadership
+                pathways designed to translate campus achievement into career
+                success.
+              </p>
+            </div>
+            <div class="benefits-grid1">
+              <div data-benefit="development" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978m7-7.318v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978M18 9h1.5a1 1 0 0 0 0-5H18M4 22h16"
+                      ></path>
+                      <path
+                        d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1zm0 0H4.5a1 1 0 0 1 0-5H6"
+                      ></path>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Professional Development</h3>
+                <p>
+                  Exclusive workshops, industry-led masterclasses, and
+                  resume-to-interview coaching focused on market-ready
+                  skills—finance, management, consulting, entrepreneurship, and
+                  more.
+                </p>
+              </div>
+              <div data-benefit="mentorship" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"
+                      ></path>
+                      <circle cx="9" cy="7" r="4"></circle>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Mentorship Network</h3>
+                <p>
+                  One-on-one and cohort mentorship with alumni and industry
+                  professionals. Targeted mentorship plans, regular check-ins,
+                  and portfolio reviews provide actionable guidance.
+                </p>
+              </div>
+              <div data-benefit="networking" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <rect width="6" height="6" x="16" y="16" rx="1"></rect>
+                      <rect width="6" height="6" x="2" y="16" rx="1"></rect>
+                      <rect width="6" height="6" x="9" y="2" rx="1"></rect>
+                      <path
+                        d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3m-7-4V8"
+                      ></path>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Strategic Networking</h3>
+                <p>
+                  Curated networking events, company meet-and-greets, and
+                  sector-specific mixers that connect members to recruiters and
+                  decision-makers.
+                </p>
+              </div>
+              <div data-benefit="leadership" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <circle cx="12" cy="12" r="6"></circle>
+                      <circle cx="12" cy="12" r="2"></circle>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Leadership Experience</h3>
+                <p>
+                  Structured leadership tracks—project leads, committee chairs,
+                  and executive roles—offer real-world management experience and
+                  documented achievements.
+                </p>
+              </div>
+              <div data-benefit="resources" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"
+                      ></path>
+                      <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Career Resources &amp; Access</h3>
+                <p>
+                  Priority access to internship and job listings, employer
+                  panels, and fast-track interview opportunities with partner
+                  organizations.
+                </p>
+              </div>
+              <div data-benefit="recognition" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="m15.477 12.89l1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"
+                      ></path>
+                      <circle cx="12" cy="8" r="6"></circle>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Professional Recognition</h3>
+                <p>
+                  Earn tangible credentials through participation and
+                  leadership—certificates, recommendation letters, and spotlight
+                  features that demonstrate competence.
+                </p>
+              </div>
+              <div data-benefit="outcomes" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <path d="M3 3v16a2 2 0 0 0 2 2h16"></path>
+                      <path d="m19 9l-5 5l-4-4l-3 3"></path>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Data-Driven Outcomes</h3>
+                <p>
+                  Our programming emphasizes measurable results—placement rates,
+                  internship conversions, and mentorship impact—so members can
+                  make informed decisions.
+                </p>
+              </div>
+              <div data-benefit="support" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>Confidential Support</h3>
+                <p>
+                  Personalized career advising and goal-setting sessions in a
+                  secure, professional environment to ensure each member's plan
+                  aligns with industry standards.
+                </p>
+              </div>
+              <div data-benefit="community" class="benefit-card">
+                <div class="benefit-icon1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676a.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>Trusted Community</h3>
+                <p>
+                  Join a trusted community that bridges academic achievement and
+                  professional success—ALPFA Kean membership is a strategic
+                  investment in your career trajectory.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="apply" class="apply-section">
+          <div class="apply-container">
+            <div class="apply-header">
+              <h2 class="section-title">Join &amp; Apply</h2>
+              <p class="section-subtitle">
+                Ready to join ALPFA Kean and accelerate your professional
+                journey? Follow these straightforward steps to apply. We
+                prioritize clarity, fairness, and a smooth enrollment experience
+                for all majors and backgrounds.
+              </p>
+            </div>
+            <div class="apply-content">
+              <div class="apply-main-content">
+                <div class="apply-section-block">
+                  <h3>Eligibility</h3>
+                  <ul class="eligibility-list">
+                    <li>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M20 6L9 17l-5-5"
+                        ></path>
+                      </svg>
+                      <span>
+                        Current Kean University undergraduate or graduate
+                        student in good academic standing
+                      </span>
+                    </li>
+                    <li>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M20 6L9 17l-5-5"
+                        ></path>
+                      </svg>
+                      <span>
+                        Open to all majors committed to professional
+                        development, leadership, and community engagement
+                      </span>
+                    </li>
+                    <li>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M20 6L9 17l-5-5"
+                        ></path>
+                      </svg>
+                      <span>No prior chapter membership required</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="apply-section-block">
+                  <h3>Required Materials</h3>
+                  <ul class="materials-list">
+                    <li>
+                      <span>
+                        Completed membership application form (digital
+                        submission)
+                      </span>
+                    </li>
+                    <li>
+                      <span>
+                        Current Kean student ID number and university email
+                        address
+                      </span>
+                    </li>
+                    <li>
+                      <span>
+                        Brief personal statement (150–300 words) outlining your
+                        goals and what you hope to gain from ALPFA Kean
+                      </span>
+                    </li>
+                    <li>
+                      <span>
+                        Resume (one page preferred) showcasing academic,
+                        extracurricular, and work experience
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="apply-section-block">
+                  <h3>Application Steps</h3>
+                  <ol class="application-steps">
+                    <li>
+                      <span class="step-number">1</span>
+                      <div class="step-content">
+                        <h4>Complete the online application</h4>
+                        <p>
+                          Provide contact details, major, year, and student ID.
+                        </p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="step-number">2</span>
+                      <div class="step-content">
+                        <h4>Upload documents</h4>
+                        <p>
+                          Attach your resume and personal statement in PDF or
+                          DOCX format.
+                        </p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="step-number">3</span>
+                      <div class="step-content">
+                        <h4>Review and submit</h4>
+                        <p>
+                          Confirm your information and submit the application.
+                          You will receive an email confirmation within 48
+                          hours.
+                        </p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="step-number">4</span>
+                      <div class="step-content">
+                        <h4>Eligibility verification</h4>
+                        <p>
+                          Membership team verifies student status and materials
+                          (typically 3–5 business days).
+                        </p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="step-number">5</span>
+                      <div class="step-content">
+                        <h4>Welcome and orientation</h4>
+                        <p>
+                          Accepted members receive an invitation to the next New
+                          Member Orientation and access to member resources and
+                          events.
+                        </p>
+                      </div>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+              <div class="apply-cta-sidebar">
+                <div class="cta-card1">
+                  <h3>Start Your Application</h3>
+                  <p>
+                    Join hundreds of successful professionals who launched their
+                    careers through ALPFA Kean.
+                  </p>
+                  <button class="btn btn-primary btn-xl">Apply Now</button>
+                  <div class="timeline-info">
+                    <h4>Decision Timeline</h4>
+                    <p>
+                      Confirmation email within 48 hours of submission; final
+                      verification and welcome packet within 3–5 business days.
+                    </p>
+                  </div>
+                  <div class="help-section">
+                    <h4>Need Help?</h4>
+                    <p>
+                      <span>Email</span>
+                      <a href="mailto:keanalpfa@kean.edu?subject="></a>
+                    </p>
+                    <div>
+                      <a href="mailto:keanalpfa@kean.edu?subject=">
+                        <span>keanalpfa@kean.edu</span>
+                      </a>
+                    </div>
+                    <a href="mailto:keanalpfa@kean.edu?subject="></a>
+                    <span>
+                      for guidance on documents or to request reasonable
+                      accommodations.
+                    </span>
+                    <p></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="pricing" class="pricing-section">
+          <div class="pricing-container">
+            <div class="pricing-header">
+              <h2 class="section-title">Pricing &amp; Scholarships</h2>
+              <p class="section-subtitle">
+                Transparent pricing structured to maximize access while
+                maintaining professional value
+              </p>
+            </div>
+            <div class="pricing-grid">
+              <div class="pricing-card student-pricing">
+                <div class="pricing-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0zM22 10v6"
+                      ></path>
+                      <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Student Membership</h3>
+                <div class="price">
+                  <span class="currency">$</span>
+                  <span class="amount">25</span>
+                  <span class="period">/year</span>
+                </div>
+                <ul class="pricing-features">
+                  <li><span>All professional development workshops</span></li>
+                  <li><span>Mentorship program access</span></li>
+                  <li><span>Networking events</span></li>
+                  <li><span>Career resources</span></li>
+                  <li><span>Leadership opportunities</span></li>
+                </ul>
+              </div>
+              <div class="pricing-card alumni-pricing">
+                <div class="pricing-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"
+                      ></path>
+                      <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                    </g>
+                  </svg>
+                </div>
+                <h3>Alumni &amp; Professional</h3>
+                <div class="price">
+                  <span class="currency">$</span>
+                  <span class="amount">60</span>
+                  <span class="period">/year</span>
+                </div>
+                <ul class="pricing-features">
+                  <li><span>Advanced professional sessions</span></li>
+                  <li><span>Mentorship as advisor</span></li>
+                  <li><span>Executive networking</span></li>
+                  <li><span>Leadership development</span></li>
+                  <li><span>Industry partnerships</span></li>
+                </ul>
+              </div>
+              <div class="pricing-card scholarship-pricing">
+                <div class="pricing-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 2v20m5-17H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>Scholarships Available</h3>
+                <div class="price">
+                  <span class="currency">Up to</span>
+                  <span class="amount">100%</span>
+                  <span class="period">covered</span>
+                </div>
+                <ul class="pricing-features">
+                  <li><span>Need-based assistance</span></li>
+                  <li><span>First-generation scholar support</span></li>
+                  <li><span>Student leader programs</span></li>
+                  <li><span>Event vouchers included</span></li>
+                  <li><span>Priority access benefits</span></li>
+                </ul>
+                <div class="scholarship-note">
+                  <p>
+                    <span class="membership-text168">How to Apply:</span>
+                    <span>
+                      Complete membership application and select Financial
+                      Assistance option. Submit brief statement outlining need
+                      and impact. Decisions within 10 business days.
+                    </span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="pricing-footer">
+              <p>
+                <span>
+                  For tailored plans, corporate sponsorships, or chapter-level
+                  discounts, contact
+                </span>
+                <a href="mailto:keanalpfa@kean.edu?subject="></a>
+              </p>
+              <div>
+                <a href="mailto:keanalpfa@kean.edu?subject=">
+                  <span>keanalpfa@kean.edu</span>
+                </a>
+              </div>
+              <a href="mailto:keanalpfa@kean.edu?subject="></a>
+              <p></p>
+            </div>
+          </div>
+        </section>
+        <section id="testimonials" class="testimonials-section">
+          <div class="testimonials-container">
+            <div class="testimonials-header">
+              <h2 class="section-title">Member Testimonials</h2>
+              <p class="section-subtitle">
+                Hear from our successful members who transformed their careers
+                through ALPFA Kean
+              </p>
+            </div>
+            <div class="testimonials-carousel">
+              <div id="testimonialsTrack" class="testimonials-track">
+                <div class="testimonial-card">
+                  <div class="testimonial-content">
+                    <p>
+                      "ALPFA Kean transformed my trajectory. Through tailored
+                      workshops and one-on-one mentorship I secured internships
+                      that led to a full-time offer. The chapter's professional
+                      network is rigorous, supportive, and results-driven."
+                    </p>
+                    <div class="testimonial-author">
+                      <img
+                        src="https://images.pexels.com/photos/3184660/pexels-photo-3184660.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                        alt="Maria R."
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4>Maria R.</h4>
+                        <span>Class of 2023, Business Analytics</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <div class="testimonial-content">
+                    <p>
+                      "Joining ALPFA Kean sharpened my leadership skills. I led
+                      a campus project that connected students with local
+                      employers and gained measurable experience in stakeholder
+                      management and project delivery."
+                    </p>
+                    <div class="testimonial-author">
+                      <img
+                        src="https://images.pexels.com/photos/4427814/pexels-photo-4427814.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                        alt="Daniel S."
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4>Daniel S.</h4>
+                        <span>Class of 2022, Management</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <div class="testimonial-content">
+                    <p>
+                      "The resume clinics and mock interviews were game
+                      changers. Faculty and alumni provided industry-level
+                      feedback that elevated my applications and interview
+                      confidence."
+                    </p>
+                    <div class="testimonial-author">
+                      <img
+                        src="https://images.pexels.com/photos/6931384/pexels-photo-6931384.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                        alt="Priya K."
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4>Priya K.</h4>
+                        <span>Class of 2024, Finance</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <div class="testimonial-content">
+                    <p>
+                      "ALPFA Kean opened doors to high-caliber internships
+                      through its employer partnerships. The professional
+                      guidance I received made me a competitive candidate in a
+                      crowded market."
+                    </p>
+                    <div class="testimonial-author">
+                      <img
+                        src="https://images.pexels.com/photos/8297440/pexels-photo-8297440.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                        alt="Luis G."
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4>Luis G.</h4>
+                        <span>Class of 2021, Accounting</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <div class="testimonial-content">
+                    <p>
+                      "As an international student, the chapter's inclusive
+                      mentorship program helped me navigate U.S. recruiting
+                      practices and professional expectations. The results were
+                      immediate."
+                    </p>
+                    <div class="testimonial-author">
+                      <img
+                        src="https://images.pexels.com/photos/3856035/pexels-photo-3856035.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                        alt="Amina T."
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4>Amina T.</h4>
+                        <span>Class of 2023, Marketing</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="testimonial-card">
+                  <div class="testimonial-content">
+                    <p>
+                      "The leadership development curriculum is structured and
+                      measurable. I left each session with clear competencies I
+                      could apply in internships and classrooms alike."
+                    </p>
+                    <div class="testimonial-author">
+                      <img
+                        src="https://images.pexels.com/photos/1181233/pexels-photo-1181233.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
+                        alt="Javier M."
+                        class="author-avatar"
+                      />
+                      <div class="author-info">
+                        <h4>Javier M.</h4>
+                        <span>Class of 2020, Economics</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-controls">
+                <button id="prevBtn" class="carousel-btn prev-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="m15 18l-6-6l6-6"
+                    ></path>
+                  </svg>
+                </button>
+                <button id="nextBtn" class="carousel-btn next-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="m9 18l6-6l-6-6"
+                    ></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="faq" class="faq-section">
+          <div class="faq-container">
+            <div class="faq-header">
+              <h2 class="section-title">Frequently Asked Questions</h2>
+              <p class="section-subtitle">
+                Get answers to common questions about ALPFA Kean membership and
+                benefits
+              </p>
+            </div>
+            <div class="faq-grid">
+              <div class="faq-item">
+                <h4>What is ALPFA Kean membership and who can join?</h4>
+                <p>
+                  ALPFA Kean is a student chapter of the Association of Latino
+                  Professionals for America focused on professional development,
+                  networking, and leadership for Kean University students of all
+                  majors. Membership is open to enrolled Kean students who
+                  commit to our values of professional growth and community
+                  engagement.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h4>What are the core benefits of joining?</h4>
+                <p>
+                  Members gain access to exclusive workshops, career panels,
+                  mentorship from alumni and industry partners, internship and
+                  job leads, leadership opportunities within our chapter, and
+                  priority registration for signature events. These resources
+                  are designed to build market-ready skills and measurable
+                  career outcomes.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h4>
+                  How much does membership cost and are there financial
+                  supports?
+                </h4>
+                <p>
+                  Student membership is $25 annually. We offer need-based
+                  scholarships and fee waivers to ensure access for qualified
+                  candidates. Financial assistance can cover full or partial
+                  membership fees plus event vouchers.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h4>What is the expected time commitment?</h4>
+                <p>
+                  Most members participate in one to three activities per month:
+                  workshops, networking sessions, or committee meetings.
+                  Leadership roles require a higher commitment, typically 5–10
+                  hours per week during peak project periods.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h4>How do I apply and how long does approval take?</h4>
+                <p>
+                  Apply through our Join &amp; Apply section. Applications are
+                  reviewed weekly; approved applicants receive confirmation and
+                  onboarding details within 5–7 business days.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h4>Are there prerequisites or GPA requirements?</h4>
+                <p>
+                  We encourage high academic standards but do not gatekeep
+                  membership strictly by GPA. Some leadership positions and
+                  scholarship opportunities may have minimum GPA criteria, which
+                  are listed in the relevant application materials.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h4>What kinds of events does ALPFA Kean host?</h4>
+                <p>
+                  We host career readiness workshops, speaker series with
+                  industry leaders, networking nights with employers and alumni,
+                  skill-building bootcamps (resume, interview, finance), and
+                  community service initiatives that reinforce leadership
+                  through action.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h4>
+                  How does ALPFA Kean support career placement and internships?
+                </h4>
+                <p>
+                  We maintain active employer relationships, curate targeted
+                  recruiting events, provide résumé and interview coaching, and
+                  facilitate introductions to alumni and corporate partners.
+                  Many members report internship and full-time offers sourced
+                  through our network.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h4>What is the mentorship program like?</h4>
+                <p>
+                  Our mentorship pairs students with alumni or industry
+                  professionals based on career interests and goals. Mentorships
+                  focus on career planning, industry insights, and professional
+                  skill development, with structured check-ins and measurable
+                  milestones.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="contact" class="contact-section">
+          <div class="contact-container">
+            <div class="contact-header">
+              <h2 class="section-title">Contact KeanConnect</h2>
+              <p class="section-subtitle">
+                We're here to help you join, grow, and connect with industry
+                leaders
+              </p>
+            </div>
+            <div class="contact-content">
+              <div class="contact-info1">
+                <div class="contact-block">
+                  <h3>Get in Touch</h3>
+                  <div class="contact-item">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <g
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                        ></path>
+                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      </g>
+                    </svg>
+                    <div>
+                      <h4>Email Us</h4>
+                      <p>
+                        <a href="mailto:keanalpfa@kean.edu?subject="></a>
+                      </p>
+                      <div>
+                        <a href="mailto:keanalpfa@kean.edu?subject=">
+                          <span>keanalpfa@kean.edu</span>
+                        </a>
+                      </div>
+                      <a href="mailto:keanalpfa@kean.edu?subject="></a>
+                      <p></p>
+                      <span>Response within 48 hours</span>
+                    </div>
+                  </div>
+                  <div class="contact-item">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                      ></path>
+                    </svg>
+                    <div>
+                      <h4>Chapter Office</h4>
+                      <p>Kean University, ALPFA Kean Chapter</p>
+                      <span>Monday–Friday, 9:00 AM–5:00 PM</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="contact-block">
+                  <h3>Leadership Connect</h3>
+                  <p>
+                    Want to speak with our President or Membership Director?
+                    Request a meeting via email and indicate your preferred date
+                    and topic.
+                  </p>
+                </div>
+              </div>
+              <div class="social-newsletter">
+                <div class="social-block">
+                  <h3>Follow Us</h3>
+                  <p>
+                    Stay current on professional development events, speaker
+                    sessions, and networking opportunities.
+                  </p>
+                  <div class="social-links">
+                    <a href="#">
+                      <div aria-label="LinkedIn" class="social-link">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6M2 9h4v12H2z"
+                            ></path>
+                            <circle cx="4" cy="4" r="2"></circle>
+                          </g>
+                        </svg>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div aria-label="Instagram" class="social-link">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <rect
+                              width="20"
+                              height="20"
+                              x="2"
+                              y="2"
+                              rx="5"
+                              ry="5"
+                            ></rect>
+                            <path
+                              d="M16 11.37A4 4 0 1 1 12.63 8A4 4 0 0 1 16 11.37m1.5-4.87h.01"
+                            ></path>
+                          </g>
+                        </svg>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div aria-label="Facebook" class="social-link">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                          ></path>
+                        </svg>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div aria-label="Twitter" class="social-link">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                            d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6c2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4c-.9-4.2 4-6.6 7-3.8c1.1 0 3-1.2 3-1.2"
+                          ></path>
+                        </svg>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+                <div class="newsletter-block">
+                  <h3>Newsletter</h3>
+                  <p>
+                    Subscribe to the KeanConnect newsletter for curated career
+                    resources, event invitations, and scholarship alerts
+                    delivered monthly.
+                  </p>
+                  <button class="btn btn-primary">Subscribe Now</button>
+                </div>
+                <div class="support-block">
+                  <h3>Accessibility &amp; Support</h3>
+                  <p>
+                    If you require accommodations to participate in events or
+                    need assistance accessing membership resources, email us and
+                    we will coordinate support promptly.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <footer-wrapper class="footer-wrapper">
+          <!--Footer component-->
+          <div class="footer-container">
+            <footer class="footer-container">
+              <div class="footer-main-content">
+                <div class="footer-brand-section">
+                  <div class="footer-logo-wrapper">
+                    <h2 class="footer-brand-name">ALPFA Kean</h2>
+                    <p class="footer-tagline">
+                      Association of Latino Professionals for America
+                    </p>
+                  </div>
+                  <p class="footer-description">
+                    Empowering the next generation of Latino leaders through
+                    professional development, mentorship, and career
+                    opportunities since 1972.
+                  </p>
+                  <div class="footer-stats">
+                    <div class="footer-stat-item">
+                      <div class="footer-stat-icon">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"
+                            ></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                          </g>
+                        </svg>
+                      </div>
+                      <div class="footer-stat-content">
+                        <span class="footer-stat-number">15,000+</span>
+                        <span class="footer-stat-label">
+                          Members Nationwide
+                        </span>
+                      </div>
+                    </div>
+                    <div class="footer-stat-item">
+                      <div class="footer-stat-icon">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                        >
+                          <g
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="2"
+                          >
+                            <path
+                              d="m15.477 12.89l1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"
+                            ></path>
+                            <circle cx="12" cy="8" r="6"></circle>
+                          </g>
+                        </svg>
+                      </div>
+                      <div class="footer-stat-content">
+                        <span class="footer-stat-number">50+</span>
+                        <span class="footer-stat-label">
+                          Years of Excellence
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="footer-navigation-grid">
+                  <nav class="footer-nav-column">
+                    <h3 class="footer-nav-title">Organization</h3>
+                    <ul class="footer-nav-list">
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Homepage</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>About ALPFA</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Leadership Team</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Chapter History</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>National Network</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </nav>
+                  <nav class="footer-nav-column">
+                    <h3 class="footer-nav-title">Membership</h3>
+                    <ul class="footer-nav-list">
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Membership</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Join Today</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Member Benefits</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Student Chapters</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Alumni Network</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </nav>
+                  <nav class="footer-nav-column">
+                    <h3 class="footer-nav-title">Resources</h3>
+                    <ul class="footer-nav-list">
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Mentorship &amp; Career Resources</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Professional Development</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Workshops &amp; Events</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Networking Opportunities</span>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#">
+                          <div class="footer-nav-link">
+                            <span>Career Center</span>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </nav>
+                  <div class="footer-contact-section">
+                    <h3 class="footer-nav-title">Get Connected</h3>
+                    <div class="footer-contact-info">
+                      <div class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <g
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                            >
+                              <path
+                                d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"
+                              ></path>
+                              <rect
+                                width="20"
+                                height="16"
+                                x="2"
+                                y="4"
+                                rx="2"
+                              ></rect>
+                            </g>
+                          </svg>
+                        </div>
+                        <a href="mailto:keanalpfa@kean.edu?subject=">
+                          <div class="footer-contact-link">
+                            <span>keanalpfa@kean.edu</span>
+                          </div>
+                        </a>
+                      </div>
+                      <div class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                          >
+                            <path
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              stroke-width="2"
+                              d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"
+                            ></path>
+                          </svg>
+                        </div>
+                        <span class="footer-contact-text">
+                          Kean University Campus
+                        </span>
+                      </div>
+                    </div>
+                    <div class="footer-social-section">
+                      <h4 class="footer-social-title">Follow Our Journey</h4>
+                      <div class="footer-social-links">
+                        <a href="#">
+                          <div aria-label="Facebook" class="footer-social-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                              ></path>
+                            </svg>
+                          </div>
+                        </a>
+                        <a href="#">
+                          <div aria-label="Twitter" class="footer-social-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <path
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6c2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4c-.9-4.2 4-6.6 7-3.8c1.1 0 3-1.2 3-1.2"
+                              ></path>
+                            </svg>
+                          </div>
+                        </a>
+                        <a href="#">
+                          <div aria-label="LinkedIn" class="footer-social-link">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <g
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                              >
+                                <path
+                                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6M2 9h4v12H2z"
+                                ></path>
+                                <circle cx="4" cy="4" r="2"></circle>
+                              </g>
+                            </svg>
+                          </div>
+                        </a>
+                        <a href="#">
+                          <div
+                            aria-label="Instagram"
+                            class="footer-social-link"
+                          >
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="24"
+                              height="24"
+                              viewBox="0 0 24 24"
+                            >
+                              <g
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                              >
+                                <rect
+                                  width="20"
+                                  height="20"
+                                  x="2"
+                                  y="2"
+                                  rx="5"
+                                  ry="5"
+                                ></rect>
+                                <path
+                                  d="M16 11.37A4 4 0 1 1 12.63 8A4 4 0 0 1 16 11.37m1.5-4.87h.01"
+                                ></path>
+                              </g>
+                            </svg>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="footer-newsletter-banner">
+                <div class="footer-newsletter-content">
+                  <div class="footer-newsletter-text">
+                    <h3 class="footer-newsletter-title">
+                      Stay Updated on Opportunities
+                    </h3>
+                    <p class="footer-newsletter-description">
+                      Get the latest news on workshops, networking events, and
+                      career opportunities delivered to your inbox.
+                    </p>
+                  </div>
+                  <div class="footer-newsletter-form">
+                    <input
+                      type="email"
+                      placeholder="Enter your email address"
+                      aria-label="Email address for newsletter"
+                      class="footer-newsletter-input"
+                    />
+                    <button
+                      type="submit"
+                      class="footer-newsletter-btn btn btn-primary"
+                    >
+                      Subscribe
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="footer-bottom-section">
+                <div class="footer-bottom-content">
+                  <div class="footer-copyright">
+                    <p class="footer-copyright-text">
+                      © 2025 ALPFA Kean Chapter. All rights reserved.
+                    </p>
+                    <p class="footer-affiliation">
+                      Affiliated with the Association of Latino Professionals
+                      for America
+                    </p>
+                  </div>
+                  <div class="footer-legal-links">
+                    <a href="#">
+                      <div class="footer-legal-link">
+                        <span>Privacy Policy</span>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div class="footer-legal-link">
+                        <span>Terms of Service</span>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div class="footer-legal-link">
+                        <span>Code of Conduct</span>
+                      </div>
+                    </a>
+                    <a href="#">
+                      <div class="footer-legal-link">
+                        <span>Accessibility</span>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </footer>
+          </div>
+        </footer-wrapper>
+        <a href="https://play.teleporthq.io/signup">
+          <div aria-label="Sign up to TeleportHQ" class="membership-container9">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 19 21"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="membership-icon83"
+            >
+              <path
+                d="M9.1017 4.64355H2.17867C0.711684 4.64355 -0.477539 5.79975 -0.477539 7.22599V13.9567C-0.477539 15.3829 0.711684 16.5391 2.17867 16.5391H9.1017C10.5687 16.5391 11.7579 15.3829 11.7579 13.9567V7.22599C11.7579 5.79975 10.5687 4.64355 9.1017 4.64355Z"
+                fill="#B23ADE"
+              ></path>
+              <path
+                d="M10.9733 12.7878C14.4208 12.7878 17.2156 10.0706 17.2156 6.71886C17.2156 3.3671 14.4208 0.649963 10.9733 0.649963C7.52573 0.649963 4.73096 3.3671 4.73096 6.71886C4.73096 10.0706 7.52573 12.7878 10.9733 12.7878Z"
+                fill="#FF5C5C"
+              ></path>
+              <path
+                d="M17.7373 13.3654C19.1497 14.1588 19.1497 15.4634 17.7373 16.2493L10.0865 20.5387C8.67402 21.332 7.51855 20.6836 7.51855 19.0968V10.5141C7.51855 8.92916 8.67402 8.2807 10.0865 9.07221L17.7373 13.3654Z"
+                fill="#2874DE"
+              ></path>
+            </svg>
+            <span class="membership-text225">Built in TeleportHQ</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
